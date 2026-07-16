@@ -1,97 +1,61 @@
-This is a new [**React Native**](https://reactnative.dev) project, bootstrapped using [`@react-native-community/cli`](https://github.com/react-native-community/cli).
+# Basic React Native Authentication App
 
-# Getting Started
+A lightweight, robust React Native application built with **TypeScript** that demonstrates a clean, production-ready authentication flow. The application features user registration with live validation, secure state management, custom inputs, dynamic keyboard handling, and responsive layouts designed for both iOS and Android.
 
-> **Note**: Make sure you have completed the [Set Up Your Environment](https://reactnative.dev/docs/set-up-your-environment) guide before proceeding.
+---
 
-## Step 1: Start Metro
+## 🚀 Features
 
-First, you will need to run **Metro**, the JavaScript build tool for React Native.
+- **Secure Authentication Flow:** Handled seamlessly via `AuthContext` with support for user registration, dynamic sign-in status, and standard logouts.
+- **Robust Register Validation:**
+  - Protects against empty text inputs.
+  - Performs regular expression (regex) checks for valid email formats (`user@domain.com`).
+  - Enforces a minimum password length of 6 characters.
+  - Validates password matches against "Confirm Password".
+- **Component-Driven Architecture:** Modulized components like `<PrimaryButton />`, `<CustomInput />`, and `<ErrorText />` which use strict TypeScript interfaces (e.g., `StyleProp<ViewStyle>` & `StyleProp<TextStyle>`) for type safety and easy styling.
 
-To start the Metro dev server, run the following command from the root of your React Native project:
+---
 
-```sh
-# Using npm
-npm start
+## 🛠️ Tech Stack & Dependencies
 
-# OR using Yarn
-yarn start
+- **Framework:** React Native
+- **Language:** TypeScript
+- **Navigation:** React Navigation (Stack / Native Stack)
+- **Layout Utilities:** `react-native-safe-area-context`
+- **State Management:** React Context API (`AuthContext`)
+
+---
+
+## 📦 Getting Started & Setup
+
+Follow these steps to run the application locally on your simulator or physical device.
+
+### 1. Prerequisites
+
+Make sure you have Node.js and the React Native/Expo CLI environment configured on your system.
+
+- **Node.js** (v22 or higher recommended)
+- **npm** or **Yarn**
+
+### 2. Clone the Repository
+
+```bash
+git clone [https://github.com/jjchan02/BasicRNAuthenticationApp.git](https://github.com/jjchan02/BasicRNAuthenticationApp.git)
+cd BasicRNAuthenticationApp
 ```
 
-## Step 2: Build and run your app
+### 3. Install Dependencies
 
-With Metro running, open a new terminal window/pane from the root of your React Native project, and use one of the following commands to build and run your Android or iOS app:
+Install all required package in package.json
 
-### Android
+```bash
+npm install
+```
 
-```sh
-# Using npm
+### 4. Run the App
+
+Start the app with below command
+
+```bash
 npm run android
-
-# OR using Yarn
-yarn android
 ```
-
-### iOS
-
-For iOS, remember to install CocoaPods dependencies (this only needs to be run on first clone or after updating native deps).
-
-The first time you create a new project, run the Ruby bundler to install CocoaPods itself:
-
-```sh
-bundle install
-```
-
-Then, and every time you update your native dependencies, run:
-
-```sh
-bundle exec pod install
-```
-
-For more information, please visit [CocoaPods Getting Started guide](https://guides.cocoapods.org/using/getting-started.html).
-
-```sh
-# Using npm
-npm run ios
-
-# OR using Yarn
-yarn ios
-```
-
-If everything is set up correctly, you should see your new app running in the Android Emulator, iOS Simulator, or your connected device.
-
-This is one way to run your app — you can also build it directly from Android Studio or Xcode.
-
-## Step 3: Modify your app
-
-Now that you have successfully run the app, let's make changes!
-
-Open `App.tsx` in your text editor of choice and make some changes. When you save, your app will automatically update and reflect these changes — this is powered by [Fast Refresh](https://reactnative.dev/docs/fast-refresh).
-
-When you want to forcefully reload, for example to reset the state of your app, you can perform a full reload:
-
-- **Android**: Press the <kbd>R</kbd> key twice or select **"Reload"** from the **Dev Menu**, accessed via <kbd>Ctrl</kbd> + <kbd>M</kbd> (Windows/Linux) or <kbd>Cmd ⌘</kbd> + <kbd>M</kbd> (macOS).
-- **iOS**: Press <kbd>R</kbd> in iOS Simulator.
-
-## Congratulations! :tada:
-
-You've successfully run and modified your React Native App. :partying_face:
-
-### Now what?
-
-- If you want to add this new React Native code to an existing application, check out the [Integration guide](https://reactnative.dev/docs/integration-with-existing-apps).
-- If you're curious to learn more about React Native, check out the [docs](https://reactnative.dev/docs/getting-started).
-
-# Troubleshooting
-
-If you're having issues getting the above steps to work, see the [Troubleshooting](https://reactnative.dev/docs/troubleshooting) page.
-
-# Learn More
-
-To learn more about React Native, take a look at the following resources:
-
-- [React Native Website](https://reactnative.dev) - learn more about React Native.
-- [Getting Started](https://reactnative.dev/docs/environment-setup) - an **overview** of React Native and how setup your environment.
-- [Learn the Basics](https://reactnative.dev/docs/getting-started) - a **guided tour** of the React Native **basics**.
-- [Blog](https://reactnative.dev/blog) - read the latest official React Native **Blog** posts.
-- [`@facebook/react-native`](https://github.com/facebook/react-native) - the Open Source; GitHub **repository** for React Native.
